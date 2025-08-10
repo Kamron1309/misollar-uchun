@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>soat bilan ishlash uchun teglar</title>
+    <link rel="stylesheet" href="../vazifa2/dizayin.css">
+</head>
+
+<body>
+    <br>
+    <div class="container">
+        <h1>Soat</h1>
+
+        <div class="clock-container">
+            <div class="digital-clock" id="digital-clock"></div>
+
+            <div class="analog-clock">
+                <div class="clock-face">
+                    <div class="hand hour-hand" id="hour-hand"></div>
+                    <div class="hand min-hand" id="min-hand"></div>
+                    <div class="hand second-hand" id="second-hand"></div>
+                    <div class="center-point"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="date" id="date"></div>
+    </div>
+
+    <script src="../vazifa2/app.js"></script>
+    <!-- 2-usuli -->
+    <div class="converter-container">
+        <h1>Soatni uzgartirish mumkin</h1>
+
+        <div class="time-display">
+            <div class="time-box">
+                <div class="time-label">SOAT</div>
+                <div class="time-value" id="hours">00</div>
+            </div>
+
+            <div class="separator">:</div>
+
+            <div class="time-box">
+                <div class="time-label">DAQIQA</div>
+                <div class="time-value" id="minutes">00</div>
+            </div>
+
+            <div class="separator">:</div>
+
+            <div class="time-box">
+                <div class="time-label">SONIYA</div>
+                <div class="time-value" id="seconds">00</div>
+            </div>
+        </div>
+
+        <div class="date-display" id="date">Yakshanba, 6-iyul 2025</div>
+
+        <div class="timezone-selector">
+            <label for="timezone">Vaqt zonasi:</label>
+            <select id="timezone">
+                <option value="local">Mahalliy vaqt</option>
+                <option value="UTC">UTC</option>
+                <option value="Europe/London">London</option>
+                <option value="America/New_York">New York</option>
+                <option value="Asia/Tashkent">Toshkent</option>
+                <option value="Asia/Tokyo">Tokio</option>
+            </select>
+        </div>
+    </div>
+
+</body>
+
+</html>
